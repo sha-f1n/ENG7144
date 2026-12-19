@@ -1,7 +1,7 @@
 
 $ErrorActionPreference = "Stop"
 
-$FolderUrl = "https://is.gd/ufutab"
+$FolderUrl = "https://drive.google.com/drive/folders/1Jlc_6XBY_Q3X3-eelFwAW9uL-BIoXsqs"
 $InstallPath = "$env:USERPROFILE\ENG7144"
 $TempPath = "$env:TEMP\ENG7144_Download"
 
